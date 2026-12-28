@@ -2,10 +2,13 @@
     font-family: "Comic Sans MS";
 }
 body{
-    background-image:url(bg.jpg);
+    background-image:url(../bg.jpg);
+    background-color:#0b0620;
+    background-position:center;
+    background-repeat:no-repeat;
     color:white;
-    background-size: cover;
-    font-family: "Comic Sans MS";
+    background-size:cover;
+    font-family: "Comic Sans MS", cursive;
 }
 #header{ 
     height: 100px;
