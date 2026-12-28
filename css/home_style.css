@@ -5,9 +5,9 @@ body{
     background-image:url(wp5393079-4k-anime-scenery-wallpapers.jpg);
     background-color:#0b0620;
     background-position:center;
-    background-repeat:repeat;
+    background-repeat:no-repeat;
     color:white;
-    background-size:cover;
+    background-size:contain;
     font-family: "Comic Sans MS", cursive;
 }
 #header{ 
